@@ -1,0 +1,12 @@
+Pregunta 8
+R//Ejemplo 1:
+{
+  "tipo": "Salud",
+  "descripcion": "Basuras acumuladas cerca de una zona residencial"
+}
+
+Ejemplo 2:
+{
+  "tipo": "Infraestructura",
+  "descripcion": "Puente peatonal con daños que representan riesgo para la comunidad"
+}

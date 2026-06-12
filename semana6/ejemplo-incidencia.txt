@@ -1,0 +1,7 @@
+PREGUNTA 8
+R//
+tipo": "Vía pública",
+descripcion": "Los habitantes de Istmina reportan un 
+hueco grande en una calle principal que dificulta el
+tránsito de vehículos y peatones."
+
